@@ -1,0 +1,65 @@
+<?xml-model href="../schemas/ddhi.rnc" type="application/relax-ng-compact-syntax"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Transcript of an Interview with a Narrator</title>
+      </titleStmt>
+      <publicationStmt>
+        <authority>
+          <orgName>Dartmouth Digital History Initiative</orgName>
+        </authority>
+        <date>
+          <!--  Date of publication, e.g. for citation purposes  -->
+        </date>
+      </publicationStmt>
+      <sourceDesc>
+        <recordingStmt>
+          <recording xml:id="primary_recording" type="audio" dur-iso="">
+            <!-- https://www.digi.com/resources/documentation/digidocs/90001437-13/reference/r_iso_8601_duration_format.htm -->
+            <media url="" mimeType="MIMEaudio/wav"/>
+          </recording>
+        </recordingStmt>
+        <bibl xml:id="primary_transcription">
+          <respStmt>
+            <persName>Mimi Eisenberg</persName>
+            <orgName>Wordcraft</orgName>
+            <resp ref="http://id.loc.gov/vocabulary/relators/trc.html">Transcriber</resp>
+          </respStmt>
+          <ref target="path_to_file">Primary transcription</ref>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>The Dartmouth Vietnam Project</p>
+      </projectDesc>
+      <appInfo>
+        <application ident="DDHIEncoder" version="1.0">
+          <desc>Conversion from Word docx to TEI xml.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="en-us">English</language>
+      </langUsage>
+      <particDesc>
+        <person xml:id="Contributor"/>
+        <person xml:id="Publisher"/>
+      </particDesc>
+      <settingDesc>
+        <setting>
+          <date when-iso=""/>
+          <locale/>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <u who="Publisher">[<placeName>Boston</placeName>, <placeName>Mass.</placeName>]</u>
+      <u who="Contributor"><orgName>Boston Public</orgName> LibraryPg.1[Whereas, the avails of the subscription list ofthe <orgName>Liberator</orgName> have never been sufficient to defrayits current expenses.And whereas, it is necessary to take some efficientmeasures to supply said deficiency:And whereas, in order to accomplish this object,it is necessary to manage the pecuniary affairsof this establishment in such a way as to secure theconfidence of all who feel an interest in theprosperity of the paper:Therefore, Wm <orgName>Llloyd Garrison &amp;</orgName> <persName>Isaac Knapp</persName>, proprietorsof said paper, of the first part, &amp; <persName>Francis JacksonEdmund Quincy</persName> &amp; Wm <persName>Bassett</persName>, of the second parthereby enter in to the following agreement:The said <orgName>Garrison &amp; Knapp</orgName> agree, that the saidJackson, <orgName>Quincy &amp; Bassett</orgName> shall be a committee tomanage the pecuniary concerns of the <orgName>Liberator</orgName> forone year, commencing Jan’y 1. <date>1839</date>, under the regulationsand in the manner herein after specified.The said <persName>Jackson</persName>, <placeName>Quincy</placeName>, <persName>&amp; Bassett</persName> shallappoint one of their number as a Treasurer, to receive&amp; pay out, under their direction, all moneys collectedfrom subscribers to said <persName>Liberator</persName>, and such donations asmay be made to sustain the paper. They shall alsoappoint a General Agent, whose duty it shall be toreceive all letters relating to the pecuniary concerns ofthe paper, mail the papers, correspond with subscribersand friends with a view to increase the subscription listPg.2and render such assistance to the far risen in theperformance of his editorial duties as may be necessaryThey shall also employ a competent person tokeep the books of the establishment, &amp; furnish paper onwhich to print <orgName>the Liberator, &amp; to wrap</orgName> it for the mails,so long as there are funds in their hands for that purposeMr <persName>Garrison</persName> shall be entirely <orgName>free &amp; untrammelledin</orgName> the performance of his editorial duties; and Mr.<persName>Knapp</persName> shall be employed to print the paper at 40 centsper 1000 <orgName>ems &amp; 80 cents</orgName> per token: the said <orgName>Knapp</orgName> agreeing?to print it punctually &amp; in a neat &amp; workmanlikemanner] on burgeors and brevier typeThe said <orgName>Knapp</orgName> also agrees to furnish aroom in which to keep the books &amp; mail the papers(the said papers to be folded at his expense) in considerationof which, the committee agree that he may occupya space of half a column on the inside, &amp; a column&amp; a half on the outside of the paper, <date>each week</date> withadvertisements; &amp; that the avails of all advertisementswithin the above limits shall belong to him; &amp; it is herebyagreed, that said advertisements shall not be takeninto the account in estimating the numbers of emsfor which Mr. <persName>Knapp</persName> is to be paid by the committee.It is agreed by both parties that the fundsreceived from subscribers to the paper shall be paidout as follows:On <date>the last saturday</date> in <date>January</date> the committeeshall estimate the cost of the paper on which the LiberatorPg.3may be printed for the space of <date>one month</date> – the amountof the book keeper wages, the expense of postage, the amountdue to the City carriers &amp; the cost of any fuel orfixtures that may be necessary during the same period:and they shall then have the right to set aside, out ofthe receipts from the subscribers and donors, during <date>thesaid month</date>, a sufficient sum to meet all the foregoingexpenditures. They shall then pay Mr. <persName>Knapp</persName>’s billfor printing, first in order – next, the salary of theGeneral Agent – and next the salary of Mr <persName>Garrisonfor</persName> the space of <date>one month</date>, provided there are fundssufficient for that purpose in the treasury; &amp; if there shallstill be a balance left, the committee shall retain it in theirhands, &amp; include it in the estimate of money receivedduring the succeeding <date>month</date>.And on <date>the last saturday of each succeedingmonth</date>, during <date>the year 1839</date>, they shall appropriate thefunds which they may receive. according to theforegoing rules: and if at any time there shall notbe money sufficient to defray any or all of theforegoing expenses, no pecuniary responsibilitygrowing out of the same shall rest upon the committee.If any of these regulations shall befound from experience, to be inconvenient orimpracticable they may be altered at any timeby the consent of both parties; but until so alteredthey shall be strictly adhered to; and no individual shallbe entitled to draw for his share of the funds except onPg.4or after <date>the day</date> above specified.In token of our assent to the foregoingagreement we hereby affix over signature to itthis <date>seven teenth day</date> of November 1838WitnessesGio W. BensonOliver JohnsonMm Loyd GarrisonIssac KnappFrancis <persName>JacksonEdmund QuincyWm</persName> Bassett**LiberatorFor 1838**It is further agreed that instead of <orgName>theDivision</orgName> of the funds between <orgName>Knapp, Garrison &amp; Johnsonas</orgName> specified in the foregoing instrument. <orgName>Knapp</orgName> shall nothave the preference but they shall be paid inproportion to the amount of the sums due them.<placeName>Boston</placeName> <date>Dec 22</date>. <date>1838Wm</date>. <persName>Lloyd GarrisonIsaac KnappFrancis JacksonEdmund QuincyWm</persName>. <persName>Bassett</persName></u>
+    </body>
+  </text>
+</TEI>

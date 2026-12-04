@@ -1,0 +1,45 @@
+text,spacy_label,tei_tag,start_char,end_char
+Llloyd Garrison &,ORG,orgName,501,518
+Isaac Knapp,PERSON,persName,519,530
+Francis Jackson,PERSON,persName,580,595
+Bassett,PERSON,persName,615,622
+Garrison & Knapp,ORG,orgName,705,721
+"Jackson, Quincy & Bassett",ORG,orgName,744,769
+one year,DATE,date,847,855
+1839,DATE,date,877,881
+Jackson,PERSON,persName,964,971
+Quincy,GPE,placeName,973,979
+& Bassett,PERSON,persName,981,990
+Liberator,PERSON,persName,1132,1141
+"the Liberator, & to wrap",ORG,orgName,1684,1708
+Garrison,PERSON,persName,1797,1805
+Knapp,ORG,orgName,1896,1901
+Knapp,ORG,orgName,1995,2000
+Knapp,ORG,orgName,2114,2119
+each week,DATE,date,2396,2405
+Knapp,PERSON,persName,2644,2649
+the last saturday,DATE,date,2815,2832
+January,DATE,date,2836,2843
+the day,DATE,date,2937,2944
+this seven teenth day,DATE,date,3051,3072
+November 1838,DATE,date,3076,3089
+Gio W. Benson,PERSON,persName,3102,3115
+Oliver Johnson,PERSON,persName,3117,3131
+Mm Loyd Garrison,PERSON,persName,3137,3153
+Issac Knapp,PERSON,persName,3155,3166
+Francis Jackson,PERSON,persName,3170,3185
+Edmund Quincy,PERSON,persName,3187,3200
+Mm Bassett,PERSON,persName,3204,3214
+1838,DATE,date,3235,3239
+"the
+ Division",ORG,orgName,3279,3292
+Knapp.,ORG,orgName,3314,3320
+Garrison & Johnson,ORG,orgName,3321,3339
+Knapp,ORG,orgName,3382,3387
+Boston,GPE,placeName,3494,3500
+Dec 22.,DATE,date,3501,3508
+Lloyd Garrison,PERSON,persName,3519,3533
+"Isaac Knapp
+Francis Jackson",PERSON,persName,3534,3561
+Edmund Quincy,PERSON,persName,3562,3575
+Bassett,PERSON,persName,3580,3587

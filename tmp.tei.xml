@@ -1,0 +1,65 @@
+<?xml-model href="../schemas/ddhi.rnc" type="application/relax-ng-compact-syntax"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Transcript of an Interview with a Narrator</title>
+      </titleStmt>
+      <publicationStmt>
+        <authority>
+          <orgName>Dartmouth Digital History Initiative</orgName>
+        </authority>
+        <date>
+          <!--  Date of publication, e.g. for citation purposes  -->
+        </date>
+      </publicationStmt>
+      <sourceDesc>
+        <recordingStmt>
+          <recording xml:id="primary_recording" type="audio" dur-iso="">
+            <!-- https://www.digi.com/resources/documentation/digidocs/90001437-13/reference/r_iso_8601_duration_format.htm -->
+            <media url="" mimeType="MIMEaudio/wav"/>
+          </recording>
+        </recordingStmt>
+        <bibl xml:id="primary_transcription">
+          <respStmt>
+            <persName>Mimi Eisenberg</persName>
+            <orgName>Wordcraft</orgName>
+            <resp ref="http://id.loc.gov/vocabulary/relators/trc.html">Transcriber</resp>
+          </respStmt>
+          <ref target="path_to_file">Primary transcription</ref>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>The Dartmouth Vietnam Project</p>
+      </projectDesc>
+      <appInfo>
+        <application ident="DDHIEncoder" version="1.0">
+          <desc>Conversion from Word docx to TEI xml.</desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="en-us">English</language>
+      </langUsage>
+      <particDesc>
+        <person xml:id="Contributor"/>
+        <person xml:id="Publisher"/>
+      </particDesc>
+      <settingDesc>
+        <setting>
+          <date when-iso=""/>
+          <locale/>
+        </setting>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <u who="Publisher">[Boston, Mass.]</u>
+      <u who="Contributor">Boston Public LibraryPg.1[Whereas, the avails of the subscription list ofthe Liberator have never been sufficient to defrayits current expenses.And whereas, it is necessary to take some efficientmeasures to supply said deficiency:And whereas, in order to accomplish this object,it is necessary to manage the pecuniary affairsof this establishment in such a way as to secure theconfidence of all who feel an interest in theprosperity of the paper:Therefore, Wm Llloyd Garrison &amp; Isaac Knapp, proprietorsof said paper, of the first part, &amp; Francis JacksonEdmund Quincy &amp; Wm Bassett, of the second parthereby enter in to the following agreement:The said Garrison &amp; Knapp agree, that the saidJackson, Quincy &amp; Bassett shall be a committee tomanage the pecuniary concerns of the Liberator forone year, commencing Jan’y 1. 1839, under the regulationsand in the manner herein after specified.The said Jackson, Quincy, &amp; Bassett shallappoint one of their number as a Treasurer, to receive&amp; pay out, under their direction, all moneys collectedfrom subscribers to said Liberator, and such donations asmay be made to sustain the paper. They shall alsoappoint a General Agent, whose duty it shall be toreceive all letters relating to the pecuniary concerns ofthe paper, mail the papers, correspond with subscribersand friends with a view to increase the subscription listPg.2and render such assistance to the far risen in theperformance of his editorial duties as may be necessaryThey shall also employ a competent person tokeep the books of the establishment, &amp; furnish paper onwhich to print the Liberator, &amp; to wrap it for the mails,so long as there are funds in their hands for that purposeMr Garrison shall be entirely free &amp; untrammelledin the performance of his editorial duties; and Mr.Knapp shall be employed to print the paper at 40 centsper 1000 ems &amp; 80 cents per token: the said Knapp agreeing?to print it punctually &amp; in a neat &amp; workmanlikemanner] on burgeors and brevier typeThe said Knapp also agrees to furnish aroom in which to keep the books &amp; mail the papers(the said papers to be folded at his expense) in considerationof which, the committee agree that he may occupya space of half a column on the inside, &amp; a column&amp; a half on the outside of the paper, each week withadvertisements; &amp; that the avails of all advertisementswithin the above limits shall belong to him; &amp; it is herebyagreed, that said advertisements shall not be takeninto the account in estimating the numbers of emsfor which Mr. Knapp is to be paid by the committee.It is agreed by both parties that the fundsreceived from subscribers to the paper shall be paidout as follows:On the last saturday in January the committeeshall estimate the cost of the paper on which the LiberatorPg.3may be printed for the space of one month – the amountof the book keeper wages, the expense of postage, the amountdue to the City carriers &amp; the cost of any fuel orfixtures that may be necessary during the same period:and they shall then have the right to set aside, out ofthe receipts from the subscribers and donors, during thesaid month, a sufficient sum to meet all the foregoingexpenditures. They shall then pay Mr. Knapp’s billfor printing, first in order – next, the salary of theGeneral Agent – and next the salary of Mr Garrisonfor the space of one month, provided there are fundssufficient for that purpose in the treasury; &amp; if there shallstill be a balance left, the committee shall retain it in theirhands, &amp; include it in the estimate of money receivedduring the succeeding month.And on the last saturday of each succeedingmonth, during the year 1839, they shall appropriate thefunds which they may receive. according to theforegoing rules: and if at any time there shall notbe money sufficient to defray any or all of theforegoing expenses, no pecuniary responsibilitygrowing out of the same shall rest upon the committee.If any of these regulations shall befound from experience, to be inconvenient orimpracticable they may be altered at any timeby the consent of both parties; but until so alteredthey shall be strictly adhered to; and no individual shallbe entitled to draw for his share of the funds except onPg.4or after the day above specified.In token of our assent to the foregoingagreement we hereby affix over signature to itthis seven teenth day of November 1838WitnessesGio W. BensonOliver JohnsonMm Loyd GarrisonIssac KnappFrancis JacksonEdmund QuincyWm Bassett**LiberatorFor 1838**It is further agreed that instead of theDivision of the funds between Knapp, Garrison &amp; Johnsonas specified in the foregoing instrument. Knapp shall nothave the preference but they shall be paid inproportion to the amount of the sums due them.Boston Dec 22. 1838Wm. Lloyd GarrisonIsaac KnappFrancis JacksonEdmund QuincyWm. Bassett</u>
+    </body>
+  </text>
+</TEI>
