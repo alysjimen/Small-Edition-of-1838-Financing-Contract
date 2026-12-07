@@ -1,0 +1,31 @@
+﻿error_id,page,correct_text,correct_tag,spacy_text,spacy_label,tei_as_found,error_type,judgement,fixed_in_tei
+E01,1,Wm Llloyd Garrison,persName,Llloyd Garrison &,ORG,untagged,WRONG_LABEL,certain,yes
+E02,1,Edmund Quincy,persName,,,untagged,MISSED,certain,yes
+E03,1,Wm Bassett,persName,Bassett,PERSON,<persName>Bassett</persName>,WRONG_SPAN,certain,yes
+E04,1,Garrison,persName,Garrison & Knapp,ORG,untagged,WRONG_LABEL,certain,yes
+E05,1,Knapp,persName,Garrison & Knapp,ORG,untagged,WRONG_LABEL,certain,yes
+E06,1,Jackson,persName,"Jackson, Quincy & Bassett",ORG,untagged,WRONG_LABEL,certain,yes
+E07,1,Quincy,persName,"Jackson, Quincy & Bassett",ORG,untagged,WRONG_LABEL,certain,yes
+E08,1,Bassett,persName,"Jackson, Quincy & Bassett",ORG,untagged,WRONG_LABEL,certain,yes
+E09,1,(not an entity),,one year,DATE,<date>one year</date>,FALSE_POSITIVE,judgement,yes
+E10,1,Jan’y 1. 1839,date,1839,DATE,<date>1839</date>,WRONG_SPAN,certain,yes
+E11,1,Quincy,persName,Quincy,GPE,<placeName>Quincy</placeName>,WRONG_LABEL,certain,yes
+E12,1,Bassett,persName,& Bassett,PERSON,<persName>& Bassett</persName>,WRONG_SPAN,certain,yes
+E13,1,(not an entity),,Liberator,PERSON,<persName>Liberator</persName>,FALSE_POSITIVE,certain,yes
+E14,2,(not an entity),,"the Liberator, & to wrap",ORG,not written to TEI (ORG tags were dropped),FALSE_POSITIVE,certain,yes
+E15,2,Knapp,persName,Knapp,ORG,untagged,WRONG_LABEL,certain,yes
+E16,2,Knapp,persName,Knapp,ORG,untagged,WRONG_LABEL,certain,yes
+E17,2,Knapp,persName,Knapp,ORG,untagged,WRONG_LABEL,certain,yes
+E18,2,(not an entity),,each week,DATE,<date>each week</date>,FALSE_POSITIVE,judgement,yes
+E19,2,the last saturday in January,date,the last saturday + January,DATE + DATE,<date>the last saturday</date> + <date>January</date>,WRONG_SPAN,certain,yes
+E20,3,(not an entity),,the day,DATE,<date>the day</date>,FALSE_POSITIVE,certain,yes
+E21,3,this seven teenth day of November 1838,date,this seven teenth day + November 1838,DATE + DATE,<date>this seven teenth day</date> + <date>November 1838</date>,WRONG_SPAN,certain,yes
+E22,3,(not an entity),,the /  Division,ORG,not written to TEI (ORG tags were dropped),FALSE_POSITIVE,certain,yes
+E23,3,Knapp,persName,Knapp.,ORG,untagged,WRONG_LABEL,certain,yes
+E24,3,Garrison,persName,Garrison & Johnson,ORG,untagged,WRONG_LABEL,certain,yes
+E25,3,Johnson,persName,Garrison & Johnson,ORG,untagged,WRONG_LABEL,certain,yes
+E26,3,Knapp,persName,Knapp,ORG,untagged,WRONG_LABEL,certain,yes
+E27,3,Wm. Lloyd Garrison,persName,Lloyd Garrison,PERSON,<persName>Lloyd Garrison</persName>,WRONG_SPAN,certain,yes
+E28,3,Isaac Knapp,persName,Isaac Knapp / Francis Jackson,PERSON,<persName>Isaac Knapp / Francis Jackson</persName>,WRONG_SPAN,certain,yes
+E29,3,Francis Jackson,persName,Isaac Knapp / Francis Jackson,PERSON,<persName>Isaac Knapp / Francis Jackson</persName>,WRONG_SPAN,certain,yes
+E30,3,Wm. Bassett,persName,Bassett,PERSON,<persName>Bassett</persName>,WRONG_SPAN,certain,yes
